@@ -102,7 +102,7 @@
           "name": "Royal Pleco L190 (Panaque nigrolineatus)",
           "price": "$40",
           "size": "4-5 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
