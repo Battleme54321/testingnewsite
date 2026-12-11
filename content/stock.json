@@ -112,7 +112,7 @@
           "name": "Emperor Pleco L204 (Panaqolus albivermis)",
           "price": "$60",
           "size": "6-8 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -242,7 +242,7 @@
           "name": "Rel Lizard L010A (Rhineloricaria sp)",
           "price": "$25",
           "size": "3-4 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -262,7 +262,7 @@
           "name": "Oto Cat (Otocinclus affinis)",
           "price": "$6",
           "size": "2.5-3 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -290,7 +290,7 @@
           "name": "Pygmy Cory (Gastrodermus pygmaeus)",
           "price": "$8",
           "size": "1.5-2 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -310,7 +310,7 @@
           "name": "Panda Cory (Hoplisoma panda)",
           "price": "$10",
           "size": "2-2.5 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -320,7 +320,7 @@
           "name": "Golden Panda Cory (Hoplisoma panda var)",
           "price": "$15",
           "size": "2.5-3 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -340,7 +340,7 @@
           "name": "Sterbai Cory (Hoplisoma sterbai)",
           "price": "$10",
           "size": "2.5-3 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -378,8 +378,8 @@
           "name": "Cardinal Tetra (Paracheirodon axelrodi)",
           "price": "6/$25",
           "size": "2.5*3 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -388,8 +388,8 @@
           "name": "Rummynose Tetra (Hemigrammus bleheri)",
           "price": "6/$30",
           "size": "3-3.5 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -398,8 +398,8 @@
           "name": "Neon Tetra (Paracheirodon inessi)",
           "price": "6/$25",
           "size": "2-2.5 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -409,7 +409,7 @@
           "price": "6/$25",
           "size": "1.5-2 cm",
           "sold_out": false,
-          "coming_soon": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -448,8 +448,8 @@
           "name": "Black Neon Tetra (Hyphessobrycon herbertaxelrodi)",
           "price": "6/$25",
           "size": "2.5-3 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -517,7 +517,7 @@
           "image": "/img/IMG_4688.jpeg",
           "name": "Blueberry Tetra (Hyphessobrycon wadai)",
           "price": "$12",
-          "size": "3-3.5 cm",
+          "size": "3 cm",
           "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
@@ -530,6 +530,36 @@
           "size": "2 cm",
           "sold_out": false,
           "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "name": "Lemon Tetra (H. pulchripinnis)",
+          "price": "6/$25",
+          "size": "2.5 cm",
+          "sold_out": false,
+          "coming_soon": true,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "name": "Glass Bloodfin Tetra (P. filigera)",
+          "price": "6/$30",
+          "size": "3-3.5 cm",
+          "sold_out": false,
+          "coming_soon": true,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "name": "Congo Tetra (P. interruptus)",
+          "price": "$12",
+          "size": "3-3.5 cm",
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         }
@@ -616,8 +646,8 @@
           "name": "Asian Rummynose Rasbora Males (Sawbwa resplendens)",
           "price": "$9",
           "size": "3-3.5 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         }
@@ -634,8 +664,8 @@
           "name": "Forktail Rainbowfish (Pseudomugil furcatus)",
           "price": "$8",
           "size": "2-2.5 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -674,8 +704,8 @@
           "name": "Southern Blue Eye Rainbowfish (Pseudomugil signifer)",
           "price": "$7",
           "size": "2.5 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -722,7 +752,7 @@
           "name": "Red Hamburg Cauliflower Swordtail (Xiphophorus helleri)",
           "price": "$60/pair",
           "size": "5-6 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -780,7 +810,7 @@
           "name": "Betta Plakat Nemo Copper (Betta splendens var)",
           "price": "$40",
           "size": "3-5 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -790,7 +820,7 @@
           "name": "Betta Halfmoon Avatar (Betta splendens var)",
           "price": "$50",
           "size": "3-5 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -800,15 +830,15 @@
           "name": "Betta Plakat Avatar (Betta splendens var)",
           "price": "$50",
           "size": "3-5 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
         {
           "image": "/img/IMG_4523.jpeg",
-          "name": "Betta Plakat Yellow Hellboy (Betta splendens var)",
-          "price": "$50",
+          "name": "Betta Plakat Fancy Yellow (Betta splendens var)",
+          "price": "$30",
           "size": "3-5 cm",
           "sold_out": true,
           "coming_soon": false,
@@ -817,10 +847,10 @@
         },
         {
           "image": "/img/IMG_4523.jpeg",
-          "name": "Betta Plakat Red Hellboy (Betta splendens var)",
-          "price": "$50",
+          "name": "Betta Plakat Fancy Red (Betta splendens var)",
+          "price": "$30",
           "size": "3-5 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -828,7 +858,7 @@
         {
           "image": "/img/IMG_4523.jpeg",
           "name": "Betta Plakat Red Dragon (Betta splendens var)",
-          "price": "$50",
+          "price": "$45",
           "size": "3-5 cm",
           "sold_out": true,
           "coming_soon": false,
@@ -886,7 +916,7 @@
           "name": "Super Red Cenepa Pencilfish (Nannostomus sp)",
           "price": "$75",
           "size": "2.5 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -924,8 +954,8 @@
           "name": "Clown Loach (Chromobotia macracanthus))",
           "price": "$15",
           "size": "4-5 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -954,8 +984,8 @@
           "name": "Spotted Hillstream Loach (Gastromyzon punctulatus)",
           "price": "$15",
           "size": "2.5-3 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
@@ -965,6 +995,26 @@
           "price": "$15",
           "size": "2.5-3 cm",
           "sold_out": true,
+          "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "name": "Redtail Borneo Sucker SK2 (Gastromyzon sp)",
+          "price": "$35",
+          "size": "2-2.5 cm",
+          "sold_out": false,
+          "coming_soon": true,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "name": "Marbled Kuhli Loach (Pangio myersi)",
+          "price": "$5",
+          "size": "4-6 cm",
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -992,8 +1042,8 @@
           "name": "Bloody Mary Shrimp (Neocaridina davidi)",
           "price": "6/$25",
           "size": "1.5-2 cm",
-          "sold_out": true,
-          "coming_soon": false,
+          "sold_out": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
