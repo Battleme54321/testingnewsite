@@ -1000,7 +1000,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "image": "/img/IMG_5457.jpeg",
           "name": "Redtail Borneo Sucker SK2 (Gastromyzon sp)",
           "price": "$35",
           "size": "2-2.5 cm",
@@ -1010,12 +1010,12 @@
           "show_dot": true
         },
         {
-          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "image": "/img/IMG_2107.jpeg",
           "name": "Marbled Kuhli Loach (Pangio myersi)",
           "price": "$5",
           "size": "4-6 cm",
           "sold_out": false,
-          "coming_soon": false,
+          "coming_soon": true,
           "stock_text": "",
           "show_dot": true
         },
