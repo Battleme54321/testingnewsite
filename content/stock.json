@@ -1,6 +1,6 @@
 {
-  "stock_date_auto": true,
-  "stock_date": "November 16, 2026",
+  "stock_date_auto": false,
+  "stock_date": "December 12, 2026",
   "categories": [
     {
       "title": "Plecos and Armored Catfish",
@@ -399,7 +399,7 @@
           "price": "6/$25",
           "size": "2-2.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -409,7 +409,7 @@
           "price": "6/$25",
           "size": "1.5-2 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -534,7 +534,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "image": "/img/IMG_2792.jpeg",
           "name": "Lemon Tetra (H. pulchripinnis)",
           "price": "6/$25",
           "size": "2.5 cm",
@@ -544,7 +544,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "image": "/img/IMG_5451.jpeg",
           "name": "Glass Bloodfin Tetra (P. filigera)",
           "price": "6/$30",
           "size": "3-3.5 cm",
@@ -554,7 +554,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/7e38c4cf-906e-4994-942c-32703133c1cb.jpeg",
+          "image": "/img/IMG_2121.jpeg",
           "name": "Congo Tetra (P. interruptus)",
           "price": "$12",
           "size": "3-3.5 cm",
@@ -655,6 +655,64 @@
       "id": "rasbora"
     },
     {
+      "title": "Livebearers",
+      "nav_label": "",
+      "description": "",
+      "items": [
+        {
+          "image": "/img/IMG_9417.jpeg",
+          "name": "Carolina Platy (Xiphophorus maculatus)",
+          "price": "$6",
+          "size": "2.5-3 cm",
+          "sold_out": false,
+          "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/IMG_3156.jpeg",
+          "name": "Red Wag Cauliflower Sabertail (Xiphophorus helleri)",
+          "price": "$60/pair",
+          "size": "5-6 cm",
+          "sold_out": false,
+          "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/IMG_0593.jpeg",
+          "name": "Red Hamburg Cauliflower Swordtail (Xiphophorus helleri)",
+          "price": "$60/pair",
+          "size": "5-6 cm",
+          "sold_out": true,
+          "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/IMG_2120.jpeg",
+          "name": "Albino Bloodred Cauliflower Sabertail (Xiphophorus helleri)",
+          "price": "$45/pair",
+          "size": "6-7 cm",
+          "sold_out": false,
+          "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        },
+        {
+          "image": "/img/IMG_4705.jpeg",
+          "name": "Assorted Endlers (Poecilia wingei)",
+          "price": "$5",
+          "size": "2.5-3 cm",
+          "sold_out": false,
+          "coming_soon": false,
+          "stock_text": "",
+          "show_dot": true
+        }
+      ],
+      "id": "rainbowfish"
+    },
+    {
       "title": "Rainbowfish",
       "nav_label": "",
       "description": "",
@@ -721,64 +779,6 @@
         }
       ],
       "id": "other"
-    },
-    {
-      "title": "Livebearers",
-      "nav_label": "",
-      "description": "",
-      "items": [
-        {
-          "image": "/img/IMG_9417.jpeg",
-          "name": "Carolina Platy (Xiphophorus maculatus)",
-          "price": "$6",
-          "size": "2.5-3 cm",
-          "sold_out": false,
-          "coming_soon": false,
-          "stock_text": "",
-          "show_dot": true
-        },
-        {
-          "image": "/img/IMG_3156.jpeg",
-          "name": "Red Wag Cauliflower Sabertail (Xiphophorus helleri)",
-          "price": "$60/pair",
-          "size": "5-6 cm",
-          "sold_out": false,
-          "coming_soon": false,
-          "stock_text": "",
-          "show_dot": true
-        },
-        {
-          "image": "/img/IMG_0593.jpeg",
-          "name": "Red Hamburg Cauliflower Swordtail (Xiphophorus helleri)",
-          "price": "$60/pair",
-          "size": "5-6 cm",
-          "sold_out": true,
-          "coming_soon": false,
-          "stock_text": "",
-          "show_dot": true
-        },
-        {
-          "image": "/img/IMG_2120.jpeg",
-          "name": "Albino Bloodred Cauliflower Sabertail (Xiphophorus helleri)",
-          "price": "$45/pair",
-          "size": "6-7 cm",
-          "sold_out": false,
-          "coming_soon": false,
-          "stock_text": "",
-          "show_dot": true
-        },
-        {
-          "image": "/img/IMG_4705.jpeg",
-          "name": "Assorted Endlers (Poecilia wingei)",
-          "price": "$5",
-          "size": "2.5-3 cm",
-          "sold_out": false,
-          "coming_soon": false,
-          "stock_text": "",
-          "show_dot": true
-        }
-      ],
-      "id": "rainbowfish"
     },
     {
       "title": "Labyrinth",
