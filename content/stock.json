@@ -389,7 +389,7 @@
           "price": "6/$30",
           "size": "3-3.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -449,7 +449,7 @@
           "price": "6/$25",
           "size": "2.5-3 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -539,7 +539,7 @@
           "price": "6/$25",
           "size": "2.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -549,7 +549,7 @@
           "price": "6/$30",
           "size": "3-3.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -559,7 +559,7 @@
           "price": "$12",
           "size": "3-3.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         }
@@ -647,7 +647,7 @@
           "price": "$9",
           "size": "3-3.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         }
@@ -705,7 +705,7 @@
           "price": "$7",
           "size": "2.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -955,7 +955,7 @@
           "price": "$15",
           "size": "4-5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -985,7 +985,7 @@
           "price": "$15",
           "size": "2.5-3 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -1005,7 +1005,7 @@
           "price": "$35",
           "size": "2-2.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
@@ -1015,7 +1015,7 @@
           "price": "$5",
           "size": "4-6 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
