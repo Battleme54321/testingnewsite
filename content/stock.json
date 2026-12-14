@@ -723,7 +723,7 @@
           "price": "$8",
           "size": "2-2.5 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
