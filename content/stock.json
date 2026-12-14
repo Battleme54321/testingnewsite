@@ -816,7 +816,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/IMG_4523.jpeg",
+          "image": "/img/IMG_5499.jpeg",
           "name": "Betta Halfmoon Avatar (Betta splendens var)",
           "price": "$50",
           "size": "3-5 cm",
@@ -826,7 +826,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/IMG_4523.jpeg",
+          "image": "/img/IMG_5091.jpeg",
           "name": "Betta Plakat Avatar (Betta splendens var)",
           "price": "$50",
           "size": "3-5 cm",
@@ -850,13 +850,13 @@
           "name": "Betta Plakat Fancy Red (Betta splendens var)",
           "price": "$30",
           "size": "3-5 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
         {
-          "image": "/img/IMG_4523.jpeg",
+          "image": "/img/IMG_5500.jpeg",
           "name": "Betta Plakat Red Dragon (Betta splendens var)",
           "price": "$45",
           "size": "3-5 cm",
@@ -866,7 +866,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/IMG_4523.jpeg",
+          "image": "/img/IMG_5259.jpeg",
           "name": "Betta Plakat Candy (Betta splendens var)",
           "price": "$40",
           "size": "3-5 cm",
