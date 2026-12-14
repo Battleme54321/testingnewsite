@@ -980,7 +980,7 @@
           "show_dot": true
         },
         {
-          "image": "/img/IMG_2099.jpeg",
+          "image": "/img/IMG_5519.jpeg",
           "name": "Spotted Hillstream Loach (Gastromyzon punctulatus)",
           "price": "$15",
           "size": "2.5-3 cm",
@@ -1004,7 +1004,7 @@
           "name": "Redtail Borneo Sucker SK2 (Gastromyzon sp)",
           "price": "$35",
           "size": "2-2.5 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
