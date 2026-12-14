@@ -860,7 +860,7 @@
           "name": "Betta Plakat Red Dragon (Betta splendens var)",
           "price": "$45",
           "size": "3-5 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -870,7 +870,7 @@
           "name": "Betta Plakat Candy (Betta splendens var)",
           "price": "$40",
           "size": "3-5 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
