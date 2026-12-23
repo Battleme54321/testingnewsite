@@ -12,7 +12,7 @@
           "name": "Vampire Pleco L007 (Leporacanthicus galaxias)",
           "price": "$55",
           "size": "6-8 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -20,8 +20,8 @@
         {
           "image": "/img/IMG_7040.jpeg",
           "name": "Sunshine Pleco L014 (Scobinancistrus aureatus)",
-          "price": "$100",
-          "size": "8-10 cm",
+          "price": "$140",
+          "size": "12-14 cm",
           "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
@@ -92,7 +92,7 @@
           "name": "Snowball Pleco L142 (Baryancistrus sp)",
           "price": "$60",
           "size": "6-8 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -242,7 +242,7 @@
           "name": "Rel Lizard L010A (Rhineloricaria sp)",
           "price": "$25",
           "size": "3-4 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -252,7 +252,7 @@
           "name": "Chocolate Whiptail (Rhineloricaria Lanceolata)",
           "price": "$20",
           "size": "4-5 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -378,7 +378,7 @@
           "name": "Cardinal Tetra (Paracheirodon axelrodi)",
           "price": "6/$25",
           "size": "2.5*3 cm",
-          "sold_out": true,
+          "sold_out": false,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -408,7 +408,7 @@
           "name": "Green Neon Tetra (Paracheirodon simulans)",
           "price": "6/$25",
           "size": "1.5-2 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -428,7 +428,7 @@
           "name": "Diamond Tetra (Moenkhausia pitierri)",
           "price": "6/$30",
           "size": "2.5-3 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -498,7 +498,7 @@
           "name": "Black Arrow Tetra (Inpaichthys luizae)",
           "price": "$25",
           "size": "1.5-2 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -576,7 +576,7 @@
           "name": "Harlequin Rasbora (Trigonostigma heteromorpha)",
           "price": "6/$30",
           "size": "2.5-3 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -586,7 +586,7 @@
           "name": "Galaxy Rasbora (Danio margaritatus)",
           "price": "$8",
           "size": "1.5-2 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -674,7 +674,7 @@
           "name": "Red Wag Cauliflower Sabertail (Xiphophorus helleri)",
           "price": "$60/pair",
           "size": "5-6 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -694,7 +694,7 @@
           "name": "Albino Bloodred Cauliflower Sabertail (Xiphophorus helleri)",
           "price": "$45/pair",
           "size": "6-7 cm",
-          "sold_out": false,
+          "sold_out": true,
           "coming_soon": false,
           "stock_text": "",
           "show_dot": true
@@ -1043,7 +1043,7 @@
           "price": "6/$25",
           "size": "1.5-2 cm",
           "sold_out": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "stock_text": "",
           "show_dot": true
         },
